@@ -1,0 +1,3 @@
+# Allow biome to run its install script (it fetches a native binary).
+allowBuilds:
+  '@biomejs/biome': true

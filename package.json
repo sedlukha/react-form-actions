@@ -1,0 +1,91 @@
+{
+  "name": "react-form-actions",
+  "version": "0.0.0",
+  "description": "Tree-shakeable React hooks for forms built on Server Actions and Server Components.",
+  "keywords": [
+    "react",
+    "hooks",
+    "form",
+    "server-actions",
+    "server-components",
+    "useActionState",
+    "toast",
+    "tree-shaking",
+    "nextjs"
+  ],
+  "homepage": "https://github.com/sedlukha/react-form-actions#readme",
+  "bugs": {
+    "url": "https://github.com/sedlukha/react-form-actions/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sedlukha/react-form-actions.git"
+  },
+  "license": "MIT",
+  "author": "Artur Sedlukha",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    },
+    "./use-prevent-form-reset": {
+      "types": "./dist/use-prevent-form-reset/index.d.mts",
+      "import": "./dist/use-prevent-form-reset/index.mjs"
+    },
+    "./use-button-form-status-disabling": {
+      "types": "./dist/use-button-form-status-disabling/index.d.mts",
+      "import": "./dist/use-button-form-status-disabling/index.mjs"
+    },
+    "./use-form-show-toast": {
+      "types": "./dist/use-form-show-toast/index.d.mts",
+      "import": "./dist/use-form-show-toast/index.mjs"
+    },
+    "./sonner": {
+      "types": "./dist/sonner/index.d.mts",
+      "import": "./dist/sonner/index.mjs"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit",
+    "check": "biome check",
+    "fix": "biome check --write",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "pnpm build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "sonner": ">=1"
+  },
+  "peerDependenciesMeta": {
+    "sonner": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "jsdom": "^29.1.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sonner": "^1.7.1",
+    "tsdown": "^0.22.3",
+    "typescript": "^5.7.3",
+    "vitest": "^4.1.9"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@11.5.2"
+}
