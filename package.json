@@ -1,6 +1,6 @@
 {
   "name": "react-form-actions",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Tree-shakeable React hooks for forms built on Server Actions and Server Components.",
   "keywords": [
     "react",
@@ -47,7 +47,9 @@
       "import": "./dist/sonner/index.mjs"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsdown",
     "dev": "tsdown --watch",
