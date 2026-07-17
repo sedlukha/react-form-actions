@@ -1,3 +1,14 @@
 # Allow biome to run its install script (it fetches a native binary).
 allowBuilds:
   '@biomejs/biome': true
+
+# Install native binaries for every platform we work from, not just the one
+# running pnpm. This repo is installed both from macOS and from a Linux
+# sandbox, and a single-platform install breaks the other side.
+supportedArchitectures:
+  os:
+    - darwin
+    - linux
+  cpu:
+    - arm64
+    - x64
